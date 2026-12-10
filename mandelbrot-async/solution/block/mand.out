@@ -1,0 +1,11 @@
+Loading /leonardo/prod/spack/06/install/0.22/linux-rhel8-icelake/gcc-8.5.0/nvhpc-25.11-ayzlbce6ohpmv72ncfv4ogitmppp2usq/modulefiles/nvhpc-hpcx-cuda12/25.11
+  Loading requirement: hpcx
+nvcc -O3 -g -lineinfo -arch=sm_80 -x cu -c main.cpp
+nvcc -O3 -g -lineinfo -arch=sm_80 -x cu -c mandelbrot.cpp
+nvcc -O3 -g -lineinfo -arch=sm_80 -o exe main.o mandelbrot.o
+Time: 0.021076 seconds.
+Collecting data...
+Generating '/tmp/nsys-report-e6f5.qdstrm'
+[1/1] [0%                          ] block-cuda-66064559.nsys-rep[1/1] [0%                          ] block-cuda-66064559.nsys-rep[1/1] [===23%                      ] block-cuda-66064559.nsys-rep[1/1] [=======37%                  ] block-cuda-66064559.nsys-rep[1/1] [===========50%              ] block-cuda-66064559.nsys-rep[1/1] [===========51%              ] block-cuda-66064559.nsys-rep[1/1] [============57%             ] block-cuda-66064559.nsys-rep[1/1] [=============58%            ] block-cuda-66064559.nsys-rep[1/1] [=============59%            ] block-cuda-66064559.nsys-rep[1/1] [===============66%          ] block-cuda-66064559.nsys-rep[1/1] [================71%         ] block-cuda-66064559.nsys-rep[1/1] [=================72%        ] block-cuda-66064559.nsys-rep[1/1] [=====================87%    ] block-cuda-66064559.nsys-rep[1/1] [========================100%] block-cuda-66064559.nsys-rep[1/1] [========================100%] block-cuda-66064559.nsys-rep
+Generated:
+	/leonardo_scratch/large/userinternal/lbellen1/vscode/uniroma/profiling_sapienza/nsys/mandelbrot-async/solution/block/block-cuda-66064559.nsys-rep

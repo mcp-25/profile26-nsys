@@ -1,0 +1,12 @@
+Loading /leonardo/prod/spack/06/install/0.22/linux-rhel8-icelake/gcc-8.5.0/nvhpc-25.11-ayzlbce6ohpmv72ncfv4ogitmppp2usq/modulefiles/nvhpc-hpcx-cuda12/25.11
+  Loading requirement: hpcx
+nvcc -O3 -g -lineinfo -arch=sm_80 -x cu -c main.cpp
+nvcc -O3 -g -lineinfo -arch=sm_80 -x cu -c mandelbrot.cpp
+nvcc -O3 -g -lineinfo -arch=sm_80 -o exe main.o mandelbrot.o
+Blocks: 8, streams: 2
+Time: 0.013579 seconds.
+Collecting data...
+Generating '/tmp/nsys-report-b52c.qdstrm'
+[1/1] [0%                          ] async-cuda-66064564.nsys-rep[1/1] [0%                          ] async-cuda-66064564.nsys-rep[1/1] [===23%                      ] async-cuda-66064564.nsys-rep[1/1] [=======36%                  ] async-cuda-66064564.nsys-rep[1/1] [===========50%              ] async-cuda-66064564.nsys-rep[1/1] [===========51%              ] async-cuda-66064564.nsys-rep[1/1] [============57%             ] async-cuda-66064564.nsys-rep[1/1] [=============58%            ] async-cuda-66064564.nsys-rep[1/1] [=============59%            ] async-cuda-66064564.nsys-rep[1/1] [================71%         ] async-cuda-66064564.nsys-rep[1/1] [=================72%        ] async-cuda-66064564.nsys-rep[1/1] [=====================86%    ] async-cuda-66064564.nsys-rep[1/1] [=====================87%    ] async-cuda-66064564.nsys-rep[1/1] [========================100%] async-cuda-66064564.nsys-rep[1/1] [========================100%] async-cuda-66064564.nsys-rep
+Generated:
+	/leonardo_scratch/large/userinternal/lbellen1/vscode/uniroma/profiling_sapienza/nsys/mandelbrot-async/solution/async/async-cuda-66064564.nsys-rep

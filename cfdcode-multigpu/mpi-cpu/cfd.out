@@ -1,0 +1,62 @@
+Loading /leonardo/prod/spack/06/install/0.22/linux-rhel8-icelake/gcc-8.5.0/nvhpc-25.11-ayzlbce6ohpmv72ncfv4ogitmppp2usq/modulefiles/nvhpc-hpcx-cuda12/25.11
+  Loading requirement: hpcx
+mpicc -O3 -g -c arraymalloc.c
+mpicc -O3 -g -c boundary.c
+mpicc -O3 -g -c cfd.c
+mpicc -O3 -g -c cfdio.c
+"cfdio.c", line 18: warning: variable "nvel" was declared but never referenced [declared_but_not_referenced]
+    int nvel, nrgb;
+        ^
+
+Remark: individual warnings can be suppressed with "--diag_suppress <warning-name>"
+
+"cfdio.c", line 18: warning: variable "nrgb" was declared but never referenced [declared_but_not_referenced]
+    int nvel, nrgb;
+              ^
+
+mpicc -O3 -g -c jacobi.c
+mpicc -O3 -g -o cfd arraymalloc.o boundary.o cfd.o cfdio.o jacobi.o -lm
+[1796302591.438526] [lrdn0265:1266359:0]     gdr_copy_md.c:284  UCX  WARN  could not open gdr copy, built for v2.5 but loaded v2.2
+[1796302591.438533] [lrdn0265:1266358:0]     gdr_copy_md.c:284  UCX  WARN  could not open gdr copy, built for v2.5 but loaded v2.2
+[1796302591.438537] [lrdn0265:1266360:0]     gdr_copy_md.c:284  UCX  WARN  could not open gdr copy, built for v2.5 but loaded v2.2
+[1796302591.438539] [lrdn0265:1266361:0]     gdr_copy_md.c:284  UCX  WARN  could not open gdr copy, built for v2.5 but loaded v2.2
+[1796302591.507773] [lrdn0265:1266358:0]     gdr_copy_md.c:284  UCX  WARN  could not open gdr copy, built for v2.5 but loaded v2.2
+[1796302591.507783] [lrdn0265:1266359:0]     gdr_copy_md.c:284  UCX  WARN  could not open gdr copy, built for v2.5 but loaded v2.2
+[1796302591.507778] [lrdn0265:1266361:0]     gdr_copy_md.c:284  UCX  WARN  could not open gdr copy, built for v2.5 but loaded v2.2
+[1796302591.507813] [lrdn0265:1266360:0]     gdr_copy_md.c:284  UCX  WARN  could not open gdr copy, built for v2.5 but loaded v2.2
+[1796302591.788797] [lrdn0265:1266361:0]     gdr_copy_md.c:284  UCX  WARN  could not open gdr copy, built for v2.5 but loaded v2.2
+[1796302591.788813] [lrdn0265:1266360:0]     gdr_copy_md.c:284  UCX  WARN  could not open gdr copy, built for v2.5 but loaded v2.2
+[1796302591.788813] [lrdn0265:1266358:0]     gdr_copy_md.c:284  UCX  WARN  could not open gdr copy, built for v2.5 but loaded v2.2
+[1796302591.788932] [lrdn0265:1266359:0]     gdr_copy_md.c:284  UCX  WARN  could not open gdr copy, built for v2.5 but loaded v2.2
+[1796302591.849427] [lrdn0265:1266358:0]     gdr_copy_md.c:284  UCX  WARN  could not open gdr copy, built for v2.5 but loaded v2.2
+[1796302591.853900] [lrdn0265:1266359:0]     gdr_copy_md.c:284  UCX  WARN  could not open gdr copy, built for v2.5 but loaded v2.2
+[1796302591.853912] [lrdn0265:1266361:0]     gdr_copy_md.c:284  UCX  WARN  could not open gdr copy, built for v2.5 but loaded v2.2
+[1796302591.854019] [lrdn0265:1266360:0]     gdr_copy_md.c:284  UCX  WARN  could not open gdr copy, built for v2.5 but loaded v2.2
+[1796302591.934117] [lrdn0265:1266358:0]     gdr_copy_md.c:284  UCX  WARN  could not open gdr copy, built for v2.5 but loaded v2.2
+[1796302591.934121] [lrdn0265:1266359:0]     gdr_copy_md.c:284  UCX  WARN  could not open gdr copy, built for v2.5 but loaded v2.2
+[1796302591.934123] [lrdn0265:1266361:0]     gdr_copy_md.c:284  UCX  WARN  could not open gdr copy, built for v2.5 but loaded v2.2
+[1796302591.951820] [lrdn0265:1266360:0]     gdr_copy_md.c:284  UCX  WARN  could not open gdr copy, built for v2.5 but loaded v2.2
+[1796302591.997599] [lrdn0265:1266358:0]     gdr_copy_md.c:284  UCX  WARN  could not open gdr copy, built for v2.5 but loaded v2.2
+[1796302591.997610] [lrdn0265:1266359:0]     gdr_copy_md.c:284  UCX  WARN  could not open gdr copy, built for v2.5 but loaded v2.2
+[1796302591.997611] [lrdn0265:1266361:0]     gdr_copy_md.c:284  UCX  WARN  could not open gdr copy, built for v2.5 but loaded v2.2
+[1796302592.002121] [lrdn0265:1266360:0]     gdr_copy_md.c:284  UCX  WARN  could not open gdr copy, built for v2.5 but loaded v2.2
+[1796302592.209361] [lrdn0265:1266359:0]     gdr_copy_md.c:284  UCX  WARN  could not open gdr copy, built for v2.5 but loaded v2.2
+[1796302592.209364] [lrdn0265:1266358:0]     gdr_copy_md.c:284  UCX  WARN  could not open gdr copy, built for v2.5 but loaded v2.2
+[1796302592.209352] [lrdn0265:1266361:0]     gdr_copy_md.c:284  UCX  WARN  could not open gdr copy, built for v2.5 but loaded v2.2
+[1796302592.209358] [lrdn0265:1266360:0]     gdr_copy_md.c:284  UCX  WARN  could not open gdr copy, built for v2.5 but loaded v2.2
+[1796302592.274190] [lrdn0265:1266359:0]     gdr_copy_md.c:284  UCX  WARN  could not open gdr copy, built for v2.5 but loaded v2.2
+[1796302592.274190] [lrdn0265:1266361:0]     gdr_copy_md.c:284  UCX  WARN  could not open gdr copy, built for v2.5 but loaded v2.2
+[1796302592.274191] [lrdn0265:1266360:0]     gdr_copy_md.c:284  UCX  WARN  could not open gdr copy, built for v2.5 but loaded v2.2
+[1796302592.275684] [lrdn0265:1266358:0]     gdr_copy_md.c:284  UCX  WARN  could not open gdr copy, built for v2.5 but loaded v2.2
+Scale Factor = 50, iterations = 500
+Irrotational flow
+Running CFD on 51200 x 1600 grid using 4 process(es) 
+
+Starting main loop...
+
+
+... finished
+After 500 iterations, the error is 0.00211232
+Time for 500 iterations was 25.8616 seconds
+Each iteration took 0.0517232 seconds
+... finished

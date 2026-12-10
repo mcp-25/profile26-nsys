@@ -1,0 +1,27 @@
+Loading /leonardo/prod/spack/06/install/0.22/linux-rhel8-icelake/gcc-8.5.0/nvhpc-25.11-ayzlbce6ohpmv72ncfv4ogitmppp2usq/modulefiles/nvhpc-hpcx-cuda12/25.11
+  Loading requirement: hpcx
+make: Entering directory '/leonardo_scratch/large/userinternal/lbellen1/vscode/uniroma/profiling_sapienza/nsys/cfdcode-onegpu/solution/2.nvtx/src'
+make: Nothing to be done for 'all'.
+make: Leaving directory '/leonardo_scratch/large/userinternal/lbellen1/vscode/uniroma/profiling_sapienza/nsys/cfdcode-onegpu/solution/2.nvtx/src'
+Scale Factor = 200, iterations = 50, tolerance= 0.0001
+Running CFD on 6400 x 6400 grid in serial
+
+Starting main loop...
+
+
+... finished
+After 50 iterations, the error is 0.0118995
+Time for 50 iterations was 7.79906 seconds
+Each iteration took 0.155981 seconds
+
+
+Writing data files ...
+... done!
+
+Written gnuplot script 'cfd.plt'
+... finished
+Collecting data...
+Generating '/tmp/nsys-report-4310.qdstrm'
+[1/1] [0%                          ] nvtx-cuda-66063757.nsys-rep[1/1] [0%                          ] nvtx-cuda-66063757.nsys-rep[1/1] [=========44%                ] nvtx-cuda-66063757.nsys-rep[1/1] [==========48%               ] nvtx-cuda-66063757.nsys-rep[1/1] [===========52%              ] nvtx-cuda-66063757.nsys-rep[1/1] [===========53%              ] nvtx-cuda-66063757.nsys-rep[1/1] [============54%             ] nvtx-cuda-66063757.nsys-rep[1/1] [============55%             ] nvtx-cuda-66063757.nsys-rep[1/1] [============56%             ] nvtx-cuda-66063757.nsys-rep[1/1] [============57%             ] nvtx-cuda-66063757.nsys-rep[1/1] [================70%         ] nvtx-cuda-66063757.nsys-rep[1/1] [====================83%     ] nvtx-cuda-66063757.nsys-rep[1/1] [=======================96%  ] nvtx-cuda-66063757.nsys-rep[1/1] [========================99% ] nvtx-cuda-66063757.nsys-rep[1/1] [========================100%] nvtx-cuda-66063757.nsys-rep[1/1] [========================100%] nvtx-cuda-66063757.nsys-rep
+Generated:
+	/leonardo_scratch/large/userinternal/lbellen1/vscode/uniroma/profiling_sapienza/nsys/cfdcode-onegpu/solution/2.nvtx/nvtx-cuda-66063757.nsys-rep

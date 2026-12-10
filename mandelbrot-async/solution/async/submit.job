@@ -1,0 +1,18 @@
+#!/bin/bash
+#SBATCH --nodes=1               # number of nodes
+#SBATCH --ntasks-per-node=1     # number of tasks per node
+#SBATCH --ntasks-per-socket=1   # number of tasks per socket
+#SBATCH --cpus-per-task=1       # number of CPU cores
+#SBATCH --gres=gpu:1            # number of GPUs per node
+#SBATCH --time=00:10:00         # walltime HH:MM:SS
+#SBATCH --output=mand.out       # job log
+#SBATCH --partition=boost_usr_prod
+#SBATCH -q boost_qos_dbg
+#SBATCH --exclusive
+
+NUM_BLOCKS=${NUM_BLOCKS:-8}
+NUM_STREAMS=${NUM_STREAMS:-2}
+
+source ../../../modules.sh &&
+make &&
+nsys profile --trace=cuda,osrt --output="async-cuda-${SLURM_JOB_ID:-manual}" ./exe "$NUM_BLOCKS" "$NUM_STREAMS"

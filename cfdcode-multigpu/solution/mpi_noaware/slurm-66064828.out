@@ -1,0 +1,71 @@
+Loading /leonardo/prod/spack/06/install/0.22/linux-rhel8-icelake/gcc-8.5.0/nvhpc-25.11-ayzlbce6ohpmv72ncfv4ogitmppp2usq/modulefiles/nvhpc-hpcx-cuda12/25.11
+  Loading requirement: hpcx
+nvcc -O3 -arch=sm_80 -I/leonardo/prod/spack/06/install/0.22/linux-rhel8-icelake/gcc-8.5.0/nvhpc-25.11-ayzlbce6ohpmv72ncfv4ogitmppp2usq/Linux_x86_64/25.11/comm_libs/12.9/hpcx/hpcx-2.25.1/ompi/include -I/leonardo/prod/spack/06/install/0.22/linux-rhel8-icelake/gcc-8.5.0/nvhpc-25.11-ayzlbce6ohpmv72ncfv4ogitmppp2usq/Linux_x86_64/25.11/comm_libs/12.9/hpcx/hpcx-2.25.1/ompi/include/openmpi -I/leonardo/prod/spack/06/install/0.22/linux-rhel8-icelake/gcc-8.5.0/nvhpc-25.11-ayzlbce6ohpmv72ncfv4ogitmppp2usq/Linux_x86_64/25.11/comm_libs/12.9/hpcx/hpcx-2.25.1/ompi/include/openmpi/opal/mca/hwloc/hwloc201/hwloc/include -I/leonardo/prod/spack/06/install/0.22/linux-rhel8-icelake/gcc-8.5.0/nvhpc-25.11-ayzlbce6ohpmv72ncfv4ogitmppp2usq/Linux_x86_64/25.11/comm_libs/12.9/hpcx/hpcx-2.25.1/ompi/include/openmpi/opal/mca/event/libevent2022/libevent -I/leonardo/prod/spack/06/install/0.22/linux-rhel8-icelake/gcc-8.5.0/nvhpc-25.11-ayzlbce6ohpmv72ncfv4ogitmppp2usq/Linux_x86_64/25.11/comm_libs/12.9/hpcx/hpcx-2.25.1/ompi/include/openmpi/opal/mca/event/libevent2022/libevent/include -Xcompiler=-pthread -x cu -c arraymalloc.c
+nvcc -O3 -arch=sm_80 -I/leonardo/prod/spack/06/install/0.22/linux-rhel8-icelake/gcc-8.5.0/nvhpc-25.11-ayzlbce6ohpmv72ncfv4ogitmppp2usq/Linux_x86_64/25.11/comm_libs/12.9/hpcx/hpcx-2.25.1/ompi/include -I/leonardo/prod/spack/06/install/0.22/linux-rhel8-icelake/gcc-8.5.0/nvhpc-25.11-ayzlbce6ohpmv72ncfv4ogitmppp2usq/Linux_x86_64/25.11/comm_libs/12.9/hpcx/hpcx-2.25.1/ompi/include/openmpi -I/leonardo/prod/spack/06/install/0.22/linux-rhel8-icelake/gcc-8.5.0/nvhpc-25.11-ayzlbce6ohpmv72ncfv4ogitmppp2usq/Linux_x86_64/25.11/comm_libs/12.9/hpcx/hpcx-2.25.1/ompi/include/openmpi/opal/mca/hwloc/hwloc201/hwloc/include -I/leonardo/prod/spack/06/install/0.22/linux-rhel8-icelake/gcc-8.5.0/nvhpc-25.11-ayzlbce6ohpmv72ncfv4ogitmppp2usq/Linux_x86_64/25.11/comm_libs/12.9/hpcx/hpcx-2.25.1/ompi/include/openmpi/opal/mca/event/libevent2022/libevent -I/leonardo/prod/spack/06/install/0.22/linux-rhel8-icelake/gcc-8.5.0/nvhpc-25.11-ayzlbce6ohpmv72ncfv4ogitmppp2usq/Linux_x86_64/25.11/comm_libs/12.9/hpcx/hpcx-2.25.1/ompi/include/openmpi/opal/mca/event/libevent2022/libevent/include -Xcompiler=-pthread -x cu -c boundary.c
+nvcc -O3 -arch=sm_80 -I/leonardo/prod/spack/06/install/0.22/linux-rhel8-icelake/gcc-8.5.0/nvhpc-25.11-ayzlbce6ohpmv72ncfv4ogitmppp2usq/Linux_x86_64/25.11/comm_libs/12.9/hpcx/hpcx-2.25.1/ompi/include -I/leonardo/prod/spack/06/install/0.22/linux-rhel8-icelake/gcc-8.5.0/nvhpc-25.11-ayzlbce6ohpmv72ncfv4ogitmppp2usq/Linux_x86_64/25.11/comm_libs/12.9/hpcx/hpcx-2.25.1/ompi/include/openmpi -I/leonardo/prod/spack/06/install/0.22/linux-rhel8-icelake/gcc-8.5.0/nvhpc-25.11-ayzlbce6ohpmv72ncfv4ogitmppp2usq/Linux_x86_64/25.11/comm_libs/12.9/hpcx/hpcx-2.25.1/ompi/include/openmpi/opal/mca/hwloc/hwloc201/hwloc/include -I/leonardo/prod/spack/06/install/0.22/linux-rhel8-icelake/gcc-8.5.0/nvhpc-25.11-ayzlbce6ohpmv72ncfv4ogitmppp2usq/Linux_x86_64/25.11/comm_libs/12.9/hpcx/hpcx-2.25.1/ompi/include/openmpi/opal/mca/event/libevent2022/libevent -I/leonardo/prod/spack/06/install/0.22/linux-rhel8-icelake/gcc-8.5.0/nvhpc-25.11-ayzlbce6ohpmv72ncfv4ogitmppp2usq/Linux_x86_64/25.11/comm_libs/12.9/hpcx/hpcx-2.25.1/ompi/include/openmpi/opal/mca/event/libevent2022/libevent/include -Xcompiler=-pthread -x cu -c cfd.c
+nvcc -O3 -arch=sm_80 -I/leonardo/prod/spack/06/install/0.22/linux-rhel8-icelake/gcc-8.5.0/nvhpc-25.11-ayzlbce6ohpmv72ncfv4ogitmppp2usq/Linux_x86_64/25.11/comm_libs/12.9/hpcx/hpcx-2.25.1/ompi/include -I/leonardo/prod/spack/06/install/0.22/linux-rhel8-icelake/gcc-8.5.0/nvhpc-25.11-ayzlbce6ohpmv72ncfv4ogitmppp2usq/Linux_x86_64/25.11/comm_libs/12.9/hpcx/hpcx-2.25.1/ompi/include/openmpi -I/leonardo/prod/spack/06/install/0.22/linux-rhel8-icelake/gcc-8.5.0/nvhpc-25.11-ayzlbce6ohpmv72ncfv4ogitmppp2usq/Linux_x86_64/25.11/comm_libs/12.9/hpcx/hpcx-2.25.1/ompi/include/openmpi/opal/mca/hwloc/hwloc201/hwloc/include -I/leonardo/prod/spack/06/install/0.22/linux-rhel8-icelake/gcc-8.5.0/nvhpc-25.11-ayzlbce6ohpmv72ncfv4ogitmppp2usq/Linux_x86_64/25.11/comm_libs/12.9/hpcx/hpcx-2.25.1/ompi/include/openmpi/opal/mca/event/libevent2022/libevent -I/leonardo/prod/spack/06/install/0.22/linux-rhel8-icelake/gcc-8.5.0/nvhpc-25.11-ayzlbce6ohpmv72ncfv4ogitmppp2usq/Linux_x86_64/25.11/comm_libs/12.9/hpcx/hpcx-2.25.1/ompi/include/openmpi/opal/mca/event/libevent2022/libevent/include -Xcompiler=-pthread -x cu -c cfdio.c
+cfdio.c(18): warning #177-D: variable "nvel" was declared but never referenced
+    int nvel, nrgb;
+        ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+cfdio.c(18): warning #177-D: variable "nrgb" was declared but never referenced
+    int nvel, nrgb;
+              ^
+
+nvcc -O3 -arch=sm_80 -I/leonardo/prod/spack/06/install/0.22/linux-rhel8-icelake/gcc-8.5.0/nvhpc-25.11-ayzlbce6ohpmv72ncfv4ogitmppp2usq/Linux_x86_64/25.11/comm_libs/12.9/hpcx/hpcx-2.25.1/ompi/include -I/leonardo/prod/spack/06/install/0.22/linux-rhel8-icelake/gcc-8.5.0/nvhpc-25.11-ayzlbce6ohpmv72ncfv4ogitmppp2usq/Linux_x86_64/25.11/comm_libs/12.9/hpcx/hpcx-2.25.1/ompi/include/openmpi -I/leonardo/prod/spack/06/install/0.22/linux-rhel8-icelake/gcc-8.5.0/nvhpc-25.11-ayzlbce6ohpmv72ncfv4ogitmppp2usq/Linux_x86_64/25.11/comm_libs/12.9/hpcx/hpcx-2.25.1/ompi/include/openmpi/opal/mca/hwloc/hwloc201/hwloc/include -I/leonardo/prod/spack/06/install/0.22/linux-rhel8-icelake/gcc-8.5.0/nvhpc-25.11-ayzlbce6ohpmv72ncfv4ogitmppp2usq/Linux_x86_64/25.11/comm_libs/12.9/hpcx/hpcx-2.25.1/ompi/include/openmpi/opal/mca/event/libevent2022/libevent -I/leonardo/prod/spack/06/install/0.22/linux-rhel8-icelake/gcc-8.5.0/nvhpc-25.11-ayzlbce6ohpmv72ncfv4ogitmppp2usq/Linux_x86_64/25.11/comm_libs/12.9/hpcx/hpcx-2.25.1/ompi/include/openmpi/opal/mca/event/libevent2022/libevent/include -Xcompiler=-pthread -x cu -c jacobi.c
+nvcc -O3 -arch=sm_80 -o cfd arraymalloc.o boundary.o cfd.o cfdio.o jacobi.o -L/leonardo/prod/spack/06/install/0.22/linux-rhel8-icelake/gcc-8.5.0/nvhpc-25.11-ayzlbce6ohpmv72ncfv4ogitmppp2usq/Linux_x86_64/25.11/comm_libs/12.9/hpcx/hpcx-2.25.1/ompi/lib -lmpi -Xcompiler=-pthread -lm
+[1796302541.438486] [lrdn3064:468191:0]     gdr_copy_md.c:284  UCX  WARN  could not open gdr copy, built for v2.5 but loaded v2.2
+[1796302541.438492] [lrdn3064:468192:0]     gdr_copy_md.c:284  UCX  WARN  could not open gdr copy, built for v2.5 but loaded v2.2
+[1796302541.438491] [lrdn3064:468193:0]     gdr_copy_md.c:284  UCX  WARN  could not open gdr copy, built for v2.5 but loaded v2.2
+[1796302541.438495] [lrdn3064:468190:0]     gdr_copy_md.c:284  UCX  WARN  could not open gdr copy, built for v2.5 but loaded v2.2
+[1796302541.506547] [lrdn3064:468191:0]     gdr_copy_md.c:284  UCX  WARN  could not open gdr copy, built for v2.5 but loaded v2.2
+[1796302541.506553] [lrdn3064:468193:0]     gdr_copy_md.c:284  UCX  WARN  could not open gdr copy, built for v2.5 but loaded v2.2
+[1796302541.506557] [lrdn3064:468190:0]     gdr_copy_md.c:284  UCX  WARN  could not open gdr copy, built for v2.5 but loaded v2.2
+[1796302541.506582] [lrdn3064:468192:0]     gdr_copy_md.c:284  UCX  WARN  could not open gdr copy, built for v2.5 but loaded v2.2
+[1796302541.739431] [lrdn3064:468191:0]     gdr_copy_md.c:284  UCX  WARN  could not open gdr copy, built for v2.5 but loaded v2.2
+[1796302541.739485] [lrdn3064:468190:0]     gdr_copy_md.c:284  UCX  WARN  could not open gdr copy, built for v2.5 but loaded v2.2
+[1796302541.739492] [lrdn3064:468192:0]     gdr_copy_md.c:284  UCX  WARN  could not open gdr copy, built for v2.5 but loaded v2.2
+[1796302541.739586] [lrdn3064:468193:0]     gdr_copy_md.c:284  UCX  WARN  could not open gdr copy, built for v2.5 but loaded v2.2
+[1796302541.803699] [lrdn3064:468190:0]     gdr_copy_md.c:284  UCX  WARN  could not open gdr copy, built for v2.5 but loaded v2.2
+[1796302541.803712] [lrdn3064:468192:0]     gdr_copy_md.c:284  UCX  WARN  could not open gdr copy, built for v2.5 but loaded v2.2
+[1796302541.806746] [lrdn3064:468191:0]     gdr_copy_md.c:284  UCX  WARN  could not open gdr copy, built for v2.5 but loaded v2.2
+[1796302541.806749] [lrdn3064:468193:0]     gdr_copy_md.c:284  UCX  WARN  could not open gdr copy, built for v2.5 but loaded v2.2
+[1796302541.890512] [lrdn3064:468191:0]     gdr_copy_md.c:284  UCX  WARN  could not open gdr copy, built for v2.5 but loaded v2.2
+[1796302541.890514] [lrdn3064:468193:0]     gdr_copy_md.c:284  UCX  WARN  could not open gdr copy, built for v2.5 but loaded v2.2
+[1796302541.890516] [lrdn3064:468190:0]     gdr_copy_md.c:284  UCX  WARN  could not open gdr copy, built for v2.5 but loaded v2.2
+[1796302541.890519] [lrdn3064:468192:0]     gdr_copy_md.c:284  UCX  WARN  could not open gdr copy, built for v2.5 but loaded v2.2
+[1796302541.957580] [lrdn3064:468193:0]     gdr_copy_md.c:284  UCX  WARN  could not open gdr copy, built for v2.5 but loaded v2.2
+[1796302541.957590] [lrdn3064:468190:0]     gdr_copy_md.c:284  UCX  WARN  could not open gdr copy, built for v2.5 but loaded v2.2
+[1796302541.957591] [lrdn3064:468191:0]     gdr_copy_md.c:284  UCX  WARN  could not open gdr copy, built for v2.5 but loaded v2.2
+[1796302541.957591] [lrdn3064:468192:0]     gdr_copy_md.c:284  UCX  WARN  could not open gdr copy, built for v2.5 but loaded v2.2
+[1796302542.161057] [lrdn3064:468192:0]     gdr_copy_md.c:284  UCX  WARN  could not open gdr copy, built for v2.5 but loaded v2.2
+[1796302542.161062] [lrdn3064:468190:0]     gdr_copy_md.c:284  UCX  WARN  could not open gdr copy, built for v2.5 but loaded v2.2
+[1796302542.161060] [lrdn3064:468191:0]     gdr_copy_md.c:284  UCX  WARN  could not open gdr copy, built for v2.5 but loaded v2.2
+[1796302542.161063] [lrdn3064:468193:0]     gdr_copy_md.c:284  UCX  WARN  could not open gdr copy, built for v2.5 but loaded v2.2
+[1796302542.228230] [lrdn3064:468193:0]     gdr_copy_md.c:284  UCX  WARN  could not open gdr copy, built for v2.5 but loaded v2.2
+[1796302542.228236] [lrdn3064:468191:0]     gdr_copy_md.c:284  UCX  WARN  could not open gdr copy, built for v2.5 but loaded v2.2
+[1796302542.228230] [lrdn3064:468190:0]     gdr_copy_md.c:284  UCX  WARN  could not open gdr copy, built for v2.5 but loaded v2.2
+[1796302542.228237] [lrdn3064:468192:0]     gdr_copy_md.c:284  UCX  WARN  could not open gdr copy, built for v2.5 but loaded v2.2
+MPI 2 is using GPU 2
+MPI 0 is using GPU 0
+Scale Factor = 50, iterations = 500
+Irrotational flow
+MPI 1 is using GPU 1
+MPI 3 is using GPU 3
+Running CFD on 51200 x 1600 grid using 4 process(es) 
+
+Starting main loop...
+
+
+... finished
+After 500 iterations, the error is 0.00211232
+Time for 500 iterations was 0.3593 seconds
+Each iteration took 0.0007186 seconds
+... finished
+Collecting data...
+Generating '/tmp/nsys-report-7c33.qdstrm'
+[1/1] [0%                          ] mpi_noaware-66064828.nsys-rep[1/1] [0%                          ] mpi_noaware-66064828.nsys-rep[1/1] [13%                         ] mpi_noaware-66064828.nsys-rep[1/1] [11%                         ] mpi_noaware-66064828.nsys-rep[1/1] [12%                         ] mpi_noaware-66064828.nsys-rep[1/1] [13%                         ] mpi_noaware-66064828.nsys-rep[1/1] [14%                         ] mpi_noaware-66064828.nsys-rep[1/1] [====27%                     ] mpi_noaware-66064828.nsys-rep[1/1] [============57%             ] mpi_noaware-66064828.nsys-rep[1/1] [=============58%            ] mpi_noaware-66064828.nsys-rep[1/1] [=============60%            ] mpi_noaware-66064828.nsys-rep[1/1] [==============61%           ] mpi_noaware-66064828.nsys-rep[1/1] [==============62%           ] mpi_noaware-66064828.nsys-rep[1/1] [==============63%           ] mpi_noaware-66064828.nsys-rep[1/1] [==============64%           ] mpi_noaware-66064828.nsys-rep[1/1] [===============65%          ] mpi_noaware-66064828.nsys-rep[1/1] [===============67%          ] mpi_noaware-66064828.nsys-rep[1/1] [================68%         ] mpi_noaware-66064828.nsys-rep[1/1] [================69%         ] mpi_noaware-66064828.nsys-rep[1/1] [================70%         ] mpi_noaware-66064828.nsys-rep[1/1] [=================73%        ] mpi_noaware-66064828.nsys-rep[1/1] [=================74%        ] mpi_noaware-66064828.nsys-rep[1/1] [==================75%       ] mpi_noaware-66064828.nsys-rep[1/1] [==================76%       ] mpi_noaware-66064828.nsys-rep[1/1] [==================78%       ] mpi_noaware-66064828.nsys-rep[1/1] [===================79%      ] mpi_noaware-66064828.nsys-rep[1/1] [===================80%      ] mpi_noaware-66064828.nsys-rep[1/1] [===================81%      ] mpi_noaware-66064828.nsys-rep[1/1] [====================83%     ] mpi_noaware-66064828.nsys-rep[1/1] [=====================86%    ] mpi_noaware-66064828.nsys-rep[1/1] [=====================89%    ] mpi_noaware-66064828.nsys-rep[1/1] [======================91%   ] mpi_noaware-66064828.nsys-rep[1/1] [========================100%] mpi_noaware-66064828.nsys-rep[1/1] [========================100%] mpi_noaware-66064828.nsys-rep
+Generated:
+	/leonardo_scratch/large/userinternal/lbellen1/vscode/uniroma/profiling_sapienza/nsys/cfdcode-multigpu/solution/mpi_noaware/mpi_noaware-66064828.nsys-rep

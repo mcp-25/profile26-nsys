@@ -1,0 +1,11 @@
+# Possibilities:
+# cfdcode-multigpu/mpi_aware
+# cfdcode-multigpu/mpi_noaware
+# cfdcode-onegpu/5.optimize
+# cfdcode-onegpu/4.acc
+# cfdcode-onegpu/3.filter
+# cfdcode-onegpu/2.nvtx
+# cfdcode-onegpu/start
+# mandelbrot-async/block
+# mandelbrot-async/async
+# mandelbrot-async/start
